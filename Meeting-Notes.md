@@ -1,1 +1,13 @@
-(**)18/10/17
+**18/10/17**
+
+- Evaluate current implementation of virtual checkup , the links are given below .
+   1. [ADA app](https://play.google.com/store/apps/details?id=com.ada.app&hl=en)
+   2. [WedMD](https://play.google.com/store/apps/details?id=com.webmd.android&hl=en)
+
+- Evaluate current preferable application of first-aid guide and identify their flaws .
+- Evaluate the malaria app . [Malaria App]( https://github.com/systers/malaria-app-android)
+
+**23/10/17**
+
+- Make the mockup app view within this week .
+- a rough roadmap for the upcoming weeks .
