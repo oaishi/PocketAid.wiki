@@ -1,11 +1,17 @@
 Draft RoadMap:
 
 Mockup - 2nd week
+
 First-Aid-list , medical assistance , symptoms check - 2nd+3rd week
+
 Message contacts - 4th week
+
 Reminder - 5th week
+
 Virtual checkup - 6+7+8th week
+
 Maps - 9+10th week
+
 Additional Features - 11+12th week 
 
 
