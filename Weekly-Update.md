@@ -18,6 +18,6 @@ Additional Features - 11+12th week
 
 1. First week - Evaluation of recent apps.
 
-2. Second week - Mockup creation . Rough roadmap creation , schema creation complete .
+2. Second week - Mockup creation . Rough roadmap creation , schema creation complete , Fragment lesson .
 
 3.Third week - Recycle View Implementation (Partially Completed)
