@@ -13,3 +13,9 @@
 - a rough roadmap for the upcoming weeks .
 - Recycleview for the FirstAid items within approx two days.
 - Guide implementation , search and other options within 1 and a half weeks .
+- Learn about Fragment  
+
+**03/11/17**
+
+- Learn about Firebase
+- Give a feedback and start creating the database
