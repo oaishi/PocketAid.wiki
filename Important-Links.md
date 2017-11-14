@@ -11,3 +11,5 @@
 6. [Virtual checkup link 3](https://www.irjet.net/archives/V4/i4/IRJET-V4I4669.pdf)
 
 7. [Virtual Checkup link 4](https://pdfs.semanticscholar.org/af64/f231bb78b41d6583288fb31779573c18d731.pdf)
+
+8[Aid steps](https://www.skinsight.com/disease-groups/first-aid-treatments-pictures-and-animated-instructions). 
