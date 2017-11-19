@@ -17,3 +17,5 @@
 9. **[basics](https://codetiburon.com/ultimate-guide-machine-learning-in-mobile-apps/)**
 
 10. **[Location to map url](https://stackoverflow.com/a/29633728/6307507)**
+
+11. **[locatiomanager](https://www.androidauthority.com/get-use-location-data-android-app-625012/)**
