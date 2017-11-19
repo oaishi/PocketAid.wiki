@@ -13,3 +13,7 @@
 7. [Virtual Checkup link 4](https://pdfs.semanticscholar.org/af64/f231bb78b41d6583288fb31779573c18d731.pdf)
 
 8. [Aid steps](https://www.skinsight.com/disease-groups/first-aid-treatments-pictures-and-animated-instructions). 
+
+9. **[basics](https://codetiburon.com/ultimate-guide-machine-learning-in-mobile-apps/)**
+
+10. **[Location to map url](https://stackoverflow.com/a/29633728/6307507)**
