@@ -20,8 +20,14 @@
 - Learn about Firebase
 - Give a feedback and start creating the database
 
-**14//11/17**
+**14/11/17**
 
 - Finish off the image downloading , reminders and others by this week
 - Learn and go through the research papers given
 -**_By the end of this week , you should be done with the remaining stuffs._**
+
+
+**05/12/17**
+
+- The errors are gone finally
+- Work on the Virtual Mockup and paper scrutinization
