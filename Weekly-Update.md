@@ -23,3 +23,7 @@ Additional Features - 11+12th week
 3.Third week - Recycle View Implementation (Partially Completed)
 
 4. Fourth week - Firebase and local database complete
+
+5. Up to seventh week - alarm , messaging are done
+
+6. Eighth week - Starting working on virtual checkup 
