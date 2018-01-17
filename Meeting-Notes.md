@@ -31,3 +31,8 @@
 
 - The errors are gone finally
 - Work on the Virtual Mockup and paper scrutinization
+
+**18/01/18**
+
+- The mainactivity should be a singular instanced
+- There should be an option to navigate to the original homepage screen
