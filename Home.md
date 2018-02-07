@@ -8,4 +8,4 @@ The final JSON Object is [here .](https://drive.google.com/open?id=1ioKWvN978COT
 
 And the [roadmap](https://github.com/oaishi/PocketAid/wiki/Weekly-Update) and [meeting notes](https://github.com/oaishi/PocketAid/wiki/Meeting-Notes) are available here .
 
-!https://drive.google.com/open?id=1HAQ1GJLcABkNxDPDrYp_xE-2nGwYsZ4e!
+!https://drive.google.com/open?id=1HAQ1GJLcABkNxDPDrYp_xE-2nGwYsZ4e
